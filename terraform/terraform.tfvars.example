@@ -1,0 +1,22 @@
+# GCP Project Configuration
+project_id = "your-gcp-project-id"
+
+# Service Configuration
+service_name    = "transport-api"
+container_image = "europe-west1-docker.pkg.dev/your-project/transport-api/backend:latest"
+environment     = "production"
+
+# Scaling Configuration
+min_instances = 5
+max_instances = 100
+
+# Domain Configuration
+domain_name = "api.transport.example.com"
+
+# API Gateway
+enable_api_gateway = true
+
+# Monitoring
+notification_email = "sre-team@example.com"
+pagerduty_key      = ""  # Optional: Add your PagerDuty integration key
+
